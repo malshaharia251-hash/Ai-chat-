@@ -1,0 +1,6 @@
+{
+  "name": "AI Assistant",
+  "description": "An intelligent virtual assistant powered by Gemini 3.5 Flash, with offline chat history and customizable assistant personalities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
